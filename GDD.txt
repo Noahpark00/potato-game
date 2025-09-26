@@ -1,0 +1,20 @@
+Objective:
+    Make it to the end of the game by completing levels of increasing difficulty
+
+Player stats:
+    Health
+    Defense
+    Power
+    Growing time
+
+Player abilities:
+    Plant: Spend health to plant another potato which grows into another player based on growing time
+    Double step: move two spaces instead of one
+
+Enemy stats:
+    Health
+    Defense
+
+Enemy Behavior:
+    - Moves toward player and attacks when available
+    - If there is a potato planted nearby, crush it to prevent growing
